@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的蛋糕作品集</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: #fff8f5;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: #f8d7da;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h3 {
+      margin: 0 0 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #f8d7da;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🍰 我的蛋糕作品集</h1>
+  <p>手作甜點 / 客製蛋糕 / 幸福的味道</p>
+</header>
+
+<section class="gallery">
+
+  <div class="card">
+    <!-- Thay ID_ANH_1 bằng ID file Google Drive của bạn -->
+    <img src="https://lh3.googleusercontent.com/pw/AP1GczPwrRpd21tRMT4fh9VLeMWxa5PjZHrPvreaoSx_sFTd7GGM1qWnBOB-vQ5DdGZdYbOoR7zrEYT6u4aQZHj3at9XEGkdgv03mg1bgJjY14YwZQUUOfE=w2400" alt="草莓蛋糕" loading="lazy">
+    <div class="card-content">
+      <h3>草莓鮮奶油蛋糕</h3>
+      <p>清爽不膩，使用新鮮草莓</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <!-- Thay ID_ANH_2 bằng ID file Google Drive của bạn -->
+    <img src="https://lh3.googleusercontent.com/pw/AP1GczNQXvCTDncfEdqGmmXo2nlJmK5N7kLO1IVq2d_FMMqBUnmU09MrS-HmhdRBEPqHuLW67E-BwOr1dpgFPPxsA_SnG3miaQX7b9W2typsxfvKBzVS6fY=w2400" alt="巧克力蛋糕" loading="lazy">
+    <div class="card-content">
+      <h3>濃郁巧克力蛋糕</h3>
+      <p>使用70%黑巧克力</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <!-- Thay ID_ANH_3 bằng ID file Google Drive của bạn -->
+    <img src="https://lh3.googleusercontent.com/pw/AP1GczPRxUdBwnNx5ThyhG_dWq0bFnYke6IcfKcoWHU5fK0zL0mFLj3XeSDZ0UyOQY51mv8VbPTi9Ubv65a7sV8pxTvhE9TFYsVKVX80EmvTJd0G-dvIWRw=w2400" alt="生日蛋糕" loading="lazy">
+    <div class="card-content">
+      <h3>客製生日蛋糕</h3>
+      <p>可依需求設計造型</p>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  <p>聯絡我：giangvonghia@gmail.com</p>
+</footer>
+
+</body>
+</html>
